@@ -1,0 +1,243 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# 
+# Translators:
+# Alexandre DELAUNAY <adelaunay@teclib.com>, 2013
+# Alexey Petukhov <lexx015@gmail.com>, 2021
+# Cédric Anne, 2018,2023
+# Valllium, 2021
+# Ilia Kireev, 2024
+# Obscandoble Beembersdoockle <timur.mamezhanoff@gmail.com>, 2016
+# Pavlo Lacenko <pavelhimik@gmail.com>, 2018
+msgid ""
+msgstr ""
+"Project-Id-Version: GLPI Plugin - Escalade\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-06-26 00:51+0000\n"
+"PO-Revision-Date: 2015-09-18 09:48+0000\n"
+"Last-Translator: Ilia Kireev, 2024\n"
+"Language-Team: Russian (Russia) (http://app.transifex.com/teclib/glpi-project-plugin-escalade/language/ru_RU/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ru_RU\n"
+"Plural-Forms: nplurals=4; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || (n%100>=11 && n%100<=14)? 2 : 3);\n"
+
+#: templates/escalade_form.html.twig
+msgid "Escalate ticket"
+msgstr "Переназначить заявку"
+
+#: templates/escalade_form.html.twig
+msgid "Comment"
+msgstr "Комментарий"
+
+#: templates/escalade_form.html.twig
+msgid "Assign me as an observer"
+msgstr "Назначить меня наблюдателем"
+
+#: js/cloneandlink_ticket.js.php:42
+msgid "Clone and link"
+msgstr "Клонировать и связать"
+
+#: front/config.form.php:58 inc/user.class.php:179
+#: inc/group_group.class.php:56 setup.php:189
+msgid "Escalation"
+msgstr "Переназначение"
+
+#: front/climb_group.php:43 ajax/assign_me.php:35
+msgid "missing parameters"
+msgstr "Отсутствуют параметры "
+
+#: front/ticket.form.php:55
+msgid "You must select a group."
+msgstr "Вы должны выбрать группу"
+
+#: inc/history.class.php:130
+msgid "Reassign the ticket to group"
+msgstr "Переназначить заявку группе"
+
+#: inc/history.class.php:174
+msgid "full assignation history"
+msgstr "Полная история назначений"
+
+#: inc/history.class.php:177
+msgid "View full history"
+msgstr "Просмотреть полную историю"
+
+#: inc/history.class.php:230
+msgid "Tickets to follow (escalated)"
+msgstr "Заявки к просмотру"
+
+#: inc/history.class.php:244
+msgid "Tickets to close (escalated)"
+msgstr "Заявки к закрытию"
+
+#: inc/ticket.class.php:255
+msgid "Solution provided, back to the group"
+msgstr "Решение найдено, возврат к группе"
+
+#: inc/ticket.class.php:319
+msgid "Solution rejected, return to the group"
+msgstr "Решение отклонено, возврат к группе"
+
+#: inc/ticket.class.php:427 inc/ticket.class.php:569
+#, php-format
+msgid "Escalation to the group %s."
+msgstr "Назначить заявку группе %s"
+
+#: inc/ticket.class.php:910
+msgid "Error : get old ticket"
+msgstr "Ошибка получения данных заявки"
+
+#: inc/ticket.class.php:926
+msgid "Error : adding new ticket"
+msgstr "Ошибка добавления заявки"
+
+#: inc/ticket.class.php:939
+msgid "Error : adding link between the two tickets"
+msgstr "Ошибка связывания заявок"
+
+#: inc/ticket.class.php:950 inc/ticket.class.php:992 inc/ticket.class.php:997
+msgid "This ticket has been cloned from the ticket num"
+msgstr "Заявка создана из другой, №"
+
+#: inc/ticket.class.php:956
+msgid "Error : adding followups"
+msgstr "Ошибка добавления комментария"
+
+#: inc/ticket.class.php:967
+msgid "Error : adding actors (user)"
+msgstr "Ошибка добавления пользователя"
+
+#: inc/ticket.class.php:976
+msgid "Error : adding actors (group)"
+msgstr "Ошибка добавления группы"
+
+#: inc/ticket.class.php:986
+msgid "Error : adding documents"
+msgstr "Ошибка добавления документа"
+
+#: inc/ticket.class.php:1105 inc/ticket.class.php:1106
+msgid "Escalate"
+msgstr "Переназначение"
+
+#: inc/config.class.php:37
+msgid "Configuration Escalade plugin"
+msgstr "Конфигурация плагина Escalade"
+
+#: inc/config.class.php:60
+msgid "Remove old assign group on new group assign"
+msgstr "Удалить группу, назначенную ранее, при назначении группы"
+
+#: inc/config.class.php:82
+msgid "show group assign history visually"
+msgstr "Отображать историю переназначения групп"
+
+#: inc/config.class.php:94
+msgid "Escalation history in tasks"
+msgstr "История переназначения в задачах"
+
+#: inc/config.class.php:103
+msgid "Remove technician(s) on escalation"
+msgstr "Удалить технических специалистов при переназначении"
+
+#: inc/config.class.php:115
+msgid "Ticket status after an escalation"
+msgstr "Статус заявки после переназначения"
+
+#: inc/config.class.php:127
+msgid "Assign ticket to initial group on solve ticket"
+msgstr "Назначить заявку первоначальной группе при решении"
+
+#: inc/config.class.php:140
+msgid "Assign the technical manager on ticket category change"
+msgstr "Присвоить специалиста при смене категории"
+
+#: inc/config.class.php:151
+msgid "Assign the technical group on ticket category change"
+msgstr "Назначить группу специалистов при переназначении"
+
+#: inc/config.class.php:163
+msgid "Clone tickets"
+msgstr "Клонировать заявки"
+
+#: inc/config.class.php:173
+msgid "Close cloned tickets at the same time"
+msgstr "Закрывать клонированные заявки одновременно"
+
+#: inc/config.class.php:192
+msgid "Assign me as observer by default"
+msgstr "Назначать меня наблюдателем по умолчанию"
+
+#: inc/config.class.php:200
+msgid "Use the technician's group"
+msgstr "Использовать группу специалиста"
+
+#: inc/config.class.php:218
+msgid "at creation time"
+msgstr "Во время создания"
+
+#: inc/config.class.php:220
+msgid "at modification time"
+msgstr "Во время изменения"
+
+#: inc/config.class.php:266
+msgid "Remove requester(s) on escalation"
+msgstr "Удалить заявителя(ей) при эскалации"
+
+#: inc/config.class.php:278
+msgid "Display delete button"
+msgstr "Показывать кнопку удаления"
+
+#: inc/config.class.php:347
+msgid "Enable filtering on the groups assignment"
+msgstr "Разрешить фильтрацию по назначенным группам"
+
+#: inc/config.class.php:390
+msgid "Default (not managed by plugin)"
+msgstr ""
+
+#: inc/notification.class.php:62
+msgid "Requester user of the ticket"
+msgstr "Инициатор заявки"
+
+#: inc/notification.class.php:104
+msgid "Group escalated in the ticket"
+msgstr "Группа, эскалированная в заявку"
+
+#: inc/notification.class.php:108
+msgid "Manager of the group escalated in the ticket"
+msgstr "Менеджер группы, эскалированной в заявку"
+
+#: inc/notification.class.php:114
+msgid "Requester user of the task/reminder"
+msgstr "Инициатор задачи/напоминания"
+
+#: inc/notification.class.php:119
+msgid "Last group escalated in the ticket"
+msgstr ""
+
+#: inc/notification.class.php:123
+msgid "Manager of last group escalated in the ticket"
+msgstr ""
+
+#: inc/notification.class.php:295
+msgid "Solve date modification"
+msgstr "Изменение даты решения"
+
+#: inc/user.class.php:139 hook.php:586 hook.php:605
+msgid "Bypass filtering on the groups assignment"
+msgstr "Игнорирование фильтра назначения групп"
+
+#: hook.php:541
+msgid "Group concerned by the escalation"
+msgstr "Группа, назначенная при эскалации"
+
+#: hook.php:559
+msgid "Number of escalations"
+msgstr "Число переназначений"
+
+#: hook.php:573
+msgid "Number of escalations between two groups"
+msgstr "Число переназначений между двумя группами"

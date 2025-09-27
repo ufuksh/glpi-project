@@ -1,0 +1,3 @@
+# GLPI önbellek ve log dosyalarını hariç tut
+/glpi/files/_cache/
+/glpi/files/_log/

@@ -1,0 +1,28 @@
+# IT Department Group
+dn: cn=IT,ou=groups,ou=ktu,dc=glpi,dc=local
+objectClass: groupOfNames
+cn: IT
+description: Bilgi Islem Daire Baskanligi
+member: uid=ahmet.ege,ou=people,ou=ktu,dc=glpi,dc=local
+
+# Muhasebe Department Group
+dn: cn=Muhasebe,ou=groups,ou=ktu,dc=glpi,dc=local
+objectClass: groupOfNames
+cn: Muhasebe
+description: Muhasebe Departmani
+member: uid=ayse.ozkan,ou=people,ou=ktu,dc=glpi,dc=local
+
+# Insan Kaynaklari Department Group
+dn: cn=InsanKaynaklari,ou=groups,ou=ktu,dc=glpi,dc=local
+objectClass: groupOfNames
+cn: InsanKaynaklari
+description: Insan Kaynaklari Departmani
+member: uid=zeynep.sahin,ou=people,ou=ktu,dc=glpi,dc=local
+
+# Pazarlama Department Group
+dn: cn=Pazarlama,ou=groups,ou=ktu,dc=glpi,dc=local
+objectClass: groupOfNames
+cn: Pazarlama
+description: Pazarlama ve Halkla Iliskiler
+member: uid=elif.gunes,ou=people,ou=ktu,dc=glpi,dc=local
+

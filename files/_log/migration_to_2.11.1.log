@@ -1,0 +1,48 @@
+2025-07-16 16:07:43 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+0 saniye for "Installing glpi_plugin_order_configs"
+2025-07-16 16:07:43 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+0 saniye for "Add default order state workflow"
+2025-07-16 16:07:43 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+0 saniye for "Installing glpi_plugin_order_billstates"
+2025-07-16 16:07:43 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+0 saniye for "Installing glpi_plugin_order_billtypes"
+2025-07-16 16:07:43 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+0 saniye for "Installing glpi_plugin_order_orderstates"
+2025-07-16 16:07:43 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+0 saniye for "Installing glpi_plugin_order_orders"
+2025-07-16 16:07:43 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+0 saniye for "Installing glpi_plugin_order_orders_items"
+2025-07-16 16:07:43 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+0 saniye for "Installing glpi_plugin_order_references"
+2025-07-16 16:07:43 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+0 saniye for "Installing glpi_plugin_order_deliverystates"
+2025-07-16 16:07:44 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+1 saniye for "Migrate PluginOrderOrder notifications"
+2025-07-16 16:07:44 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+0 saniye for "Installing glpi_plugin_order_orders_suppliers"
+2025-07-16 16:07:44 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+0 saniye for "Installing glpi_plugin_order_bills"
+2025-07-16 16:07:44 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+0 saniye for "Veri tabanı düzeninde değişiklik - glpi_plugin_order_orders_suppliers"
+2025-07-16 16:07:44 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+0 saniye for "Installing glpi_plugin_order_orderpayments"
+2025-07-16 16:07:44 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+0 saniye for "Installing glpi_plugin_order_ordertypes"
+2025-07-16 16:07:44 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+0 saniye for "Installing glpi_plugin_order_others"
+2025-07-16 16:07:44 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+0 saniye for "Installing glpi_plugin_order_othertypes"
+2025-07-16 16:07:44 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+0 saniye for "Installing glpi_plugin_order_preferences"
+2025-07-16 16:07:44 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+0 saniye for "Installing glpi_plugin_order_references_suppliers"
+2025-07-16 16:07:44 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+0 saniye for "Installing glpi_plugin_order_surveysuppliers"
+2025-07-16 16:07:44 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+0 saniye for "Installing glpi_plugin_order_ordertaxes"
+2025-07-16 16:07:44 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+0 saniye for "Installing glpi_plugin_order_documentcategories"
+2025-07-16 16:07:44 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+0 saniye for "Installing glpi_plugin_order_referencefrees"
+2025-07-16 16:07:44 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+0 saniye for "Installing glpi_plugin_order_accountsections"

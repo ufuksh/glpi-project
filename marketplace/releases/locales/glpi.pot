@@ -1,0 +1,595 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-11-02 11:58+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#. TRANS : %d is the number of problems
+#: inc/release.class.php:2993
+#, php-format
+msgid "%d last release"
+msgid_plural "%d last releases"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/finalization.class.php:205
+#, php-format
+msgid "%s  tests failed"
+msgstr ""
+
+#: inc/finalization.class.php:192
+#, php-format
+msgid "%s / %s deploy tasks"
+msgstr ""
+
+#: inc/finalization.class.php:174
+#, php-format
+msgid "%s / %s risks"
+msgstr ""
+
+#: inc/finalization.class.php:183
+#, php-format
+msgid "%s / %s rollbacks"
+msgstr ""
+
+#: inc/finalization.class.php:204
+#, php-format
+msgid "%s / %s tests"
+msgstr ""
+
+#: front/finalization.php:91 front/finalization.php:106
+#: inc/finalization.class.php:193
+#, php-format
+msgid "%s deploy tasks failed"
+msgstr ""
+
+#: front/finalization.php:94 front/finalization.php:109
+#, php-format
+msgid "%s tests failed"
+msgstr ""
+
+#: templates/fields_panel.html.twig:149 templates/fields_panel.html.twig:153
+msgid "Actors"
+msgstr ""
+
+#: templates/footer.html.twig:125 templates/footer.html.twig:127
+#: templates/form_test.html.twig:236 templates/form_deploytask.html.twig:376
+#: templates/form_rollback.html.twig:164 templates/form_risk.html.twig:194
+msgctxt "button"
+msgid "Add"
+msgstr ""
+
+#: inc/release.class.php:1223
+msgctxt "button"
+msgid "Add a deployment task"
+msgstr ""
+
+#: inc/release.class.php:1166
+msgctxt "button"
+msgid "Add a followup"
+msgstr ""
+
+#: inc/change_release.class.php:273
+msgid "Add a release"
+msgstr ""
+
+#: inc/release.class.php:1185
+msgctxt "button"
+msgid "Add a risk"
+msgstr ""
+
+#: inc/release.class.php:1204
+msgctxt "button"
+msgid "Add a rollback"
+msgstr ""
+
+#: inc/release.class.php:1242
+msgctxt "button"
+msgid "Add a test"
+msgstr ""
+
+#: templates/fields_panel.html.twig:173
+msgid "Associated change"
+msgid_plural "Associated changes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/testtemplate.class.php:190 templates/form_test.html.twig:190
+#: templates/form_deploytask.html.twig:261
+msgid "Associated risk"
+msgstr ""
+
+#: inc/release.class.php:2405 inc/releasetemplate.class.php:1501
+msgid "Associated with"
+msgstr ""
+
+#: inc/finalization.class.php:275
+msgid "Care all steps are not finish !"
+msgstr ""
+
+#: templates/form_deploytask.html.twig:244
+msgid "Category"
+msgid_plural "Categories"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/release.class.php:772
+msgid "Changes defined"
+msgstr ""
+
+#: templates/fields_panel.html.twig:91
+msgid "Child entities"
+msgstr ""
+
+#: inc/notificationtargetrelease.class.php:54
+msgid "Closure of a releases"
+msgstr ""
+
+#: inc/release.class.php:318 inc/releasetemplate.class.php:891
+#: templates/fields_panel.html.twig:259 templates/fields_panel.html.twig:272
+msgid "Communication"
+msgstr ""
+
+#: inc/release.class.php:333 inc/releasetemplate.class.php:896
+#: templates/fields_panel.html.twig:279
+msgid "Communication type"
+msgstr ""
+
+#: inc/review.class.php:257
+msgctxt "button"
+msgid "Conclude the review"
+msgstr ""
+
+#: templates/footer.html.twig:142 templates/form_test.html.twig:248
+#: templates/form_deploytask.html.twig:405
+#: templates/form_rollback.html.twig:176 templates/form_risk.html.twig:206
+msgid "Confirm the final deletion?"
+msgstr ""
+
+#: inc/notificationtargetrelease.class.php:716 inc/review.class.php:149
+msgid "Conforming realization"
+msgstr ""
+
+#: inc/release.class.php:2633 inc/releasetemplate.class.php:974
+msgid "Create a release"
+msgstr ""
+
+#: templates/form_risk.html.twig:179
+msgid "Create a test from this risk"
+msgstr ""
+
+#: inc/release.class.php:771
+msgid "Dates defined"
+msgstr ""
+
+#: templates/footer.html.twig:141 templates/footer.html.twig:144
+#: templates/form_test.html.twig:250 templates/form_deploytask.html.twig:407
+#: templates/form_rollback.html.twig:178 templates/form_risk.html.twig:208
+msgctxt "button"
+msgid "Delete permanently"
+msgstr ""
+
+#: inc/notificationtargetrelease.class.php:55
+msgid "Deleting a releases"
+msgstr ""
+
+#: inc/deploytasktemplate.class.php:53
+msgid "Deploy Task template"
+msgid_plural "Deploy Task templates"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/deploytasktemplate.class.php:69 inc/releasetemplate.class.php:185
+msgid "Deploy Task type"
+msgstr ""
+
+#: inc/deploytask.class.php:53 inc/finalization.class.php:191
+#: inc/notificationtargetrelease.class.php:859
+#: inc/notificationtargetrelease.class.php:879 inc/release.class.php:1956
+#: inc/release.class.php:1958 inc/releasetemplate.class.php:164
+#: inc/releasetemplate.class.php:730 inc/releasetemplate.class.php:1309
+#: inc/releasetemplate.class.php:1310 templates/timeline.html.twig:95
+msgid "Deploy task"
+msgid_plural "Deploy tasks"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/notificationtargetrelease.class.php:821 inc/typedeploytask.class.php:48
+msgid "Deploy task type"
+msgid_plural "Deploy task types"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/release.class.php:775
+msgid "Deployment tasks in progress"
+msgstr ""
+
+#: inc/releasetemplate.class.php:132
+msgid "Description"
+msgstr ""
+
+#: templates/form_test.html.twig:49 templates/form_test.html.twig:52
+#: templates/form_test.html.twig:55 templates/form_test.html.twig:216
+#: templates/form_deploytask.html.twig:46
+#: templates/form_deploytask.html.twig:53
+#: templates/form_deploytask.html.twig:60
+#: templates/form_deploytask.html.twig:287 templates/form_rollback.html.twig:51
+#: templates/form_risk.html.twig:51 templates/timeline.html.twig:121
+msgid "Done"
+msgstr ""
+
+#: templates/form_deploytask.html.twig:298
+msgid "Duration"
+msgstr ""
+
+#: inc/release.class.php:779
+msgctxt "status"
+msgid "End"
+msgstr ""
+
+#: templates/fields_panel.html.twig:66 templates/fields_panel.html.twig:80
+msgid "Entity"
+msgid_plural "Entities"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/deploytask.class.php:292 inc/deploytask.class.php:1031
+#: inc/release.class.php:780 inc/test.class.php:316 inc/test.class.php:355
+#: templates/form_test.html.twig:50 templates/form_test.html.twig:53
+#: templates/form_test.html.twig:56 templates/form_test.html.twig:217
+#: templates/form_deploytask.html.twig:49
+#: templates/form_deploytask.html.twig:56
+#: templates/form_deploytask.html.twig:63
+#: templates/form_deploytask.html.twig:288
+msgid "Failed"
+msgstr ""
+
+#: inc/finalization.class.php:54
+msgid "Finalization"
+msgstr ""
+
+#: inc/finalization.class.php:229 inc/finalization.class.php:233
+#: inc/finalization.class.php:295
+msgid "Finalize"
+msgstr ""
+
+#: templates/timeline.html.twig:97
+msgid "Followup"
+msgstr ""
+
+#: inc/release.class.php:2614 templates/fields_panel.html.twig:102
+msgid "For this change"
+msgstr ""
+
+#: inc/releasetemplate.class.php:2171
+msgid "Group in charge of the release"
+msgstr ""
+
+#: inc/notificationtargetrelease.class.php:718 inc/review.class.php:161
+msgid "Incidents during process"
+msgstr ""
+
+#: inc/change_release.class.php:53
+msgid "Link Release/Change"
+msgid_plural "Links Release/Change"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/finalization.class.php:236 inc/finalization.class.php:240
+#: inc/finalization.class.php:288
+msgid "Mark as failed"
+msgstr ""
+
+#: inc/notificationtargetrelease.class.php:52
+msgid "New release"
+msgstr ""
+
+#: inc/release.class.php:2456 inc/releasetemplate.class.php:1546
+msgid "No data available"
+msgstr ""
+
+#: inc/release.class.php:2997 inc/release.class.php:3044
+msgid "No release found."
+msgstr ""
+
+#: inc/releasetemplate.class.php:152 inc/releasetemplate.class.php:667
+#: inc/releasetemplate.class.php:833 templates/fields_panel.html.twig:223
+msgid "Non-working hours"
+msgstr ""
+
+#: inc/finalization.class.php:212
+msgid "Not yet completed"
+msgstr ""
+
+#: inc/notificationtargetrelease.class.php:701 inc/release.class.php:231
+msgctxt "quantity"
+msgid "Number of risks"
+msgstr ""
+
+#: inc/notificationtargetrelease.class.php:707 inc/release.class.php:244
+msgctxt "quantity"
+msgid "Number of rollbacks"
+msgstr ""
+
+#: inc/notificationtargetrelease.class.php:828 inc/release.class.php:271
+msgctxt "quantity"
+msgid "Number of tasks"
+msgstr ""
+
+#: inc/notificationtargetrelease.class.php:714 inc/release.class.php:257
+msgctxt "quantity"
+msgid "Number of tests"
+msgstr ""
+
+#: templates/fields_panel.html.twig:112
+msgid "Opening date"
+msgstr ""
+
+#: templates/form_deploytask.html.twig:363
+msgid "Plan this task"
+msgstr ""
+
+#: inc/change_release.class.php:316 inc/releasetemplate.class.php:636
+#: templates/fields_panel.html.twig:119
+msgid "Pre-production planned date"
+msgstr ""
+
+#: inc/release.class.php:223 inc/releasetemplate.class.php:136
+msgid "Pre-production run date"
+msgstr ""
+
+#: inc/deploytasktemplate.class.php:256 templates/form_deploytask.html.twig:168
+msgid "Previous task"
+msgstr ""
+
+#: inc/releasetemplate.class.php:74
+msgid "Processing release"
+msgstr ""
+
+#: inc/change_release.class.php:317 inc/releasetemplate.class.php:641
+#: templates/fields_panel.html.twig:126
+msgid "Production planned date"
+msgstr ""
+
+#: inc/finalization.class.php:281 inc/release.class.php:293
+#: inc/releasetemplate.class.php:140
+msgid "Production run date"
+msgstr ""
+
+#: templates/footer.html.twig:148
+msgctxt "button"
+msgid "Put in trashbin"
+msgstr ""
+
+#: inc/change_release.class.php:318 inc/notificationtargetrelease.class.php:715
+#: inc/review.class.php:139
+msgid "Real production run date"
+msgstr ""
+
+#: setup.php:97 front/change_release.form.php:48
+#: inc/notificationtargetrelease.class.php:883 inc/profile.class.php:52
+#: inc/release.class.php:74 inc/releasetemplate.class.php:947
+msgid "Release"
+msgid_plural "Releases"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/release.class.php:2847 inc/releasetemplate.class.php:1583
+msgid "Release actions details"
+msgstr ""
+
+#: inc/change_release.class.php:315 inc/releasetemplate.class.php:627
+#: inc/releasetemplate.class.php:853
+msgid "Release area"
+msgstr ""
+
+#: inc/release.class.php:770
+msgid "Release area defined"
+msgstr ""
+
+#: front/finalization.php:33
+msgid "Release finalization"
+msgstr ""
+
+#: inc/releasetemplate.class.php:61
+msgid "Release template"
+msgid_plural "Release templates"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/release.class.php:3032
+msgid "Releases on linked items"
+msgstr ""
+
+#: templates/footer.html.twig:135 templates/footer.html.twig:137
+msgctxt "button"
+msgid "Restore"
+msgstr ""
+
+#: inc/review.class.php:48
+msgid "Review"
+msgid_plural "Reviews"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/release.class.php:778
+msgid "Reviewed"
+msgstr ""
+
+#: inc/deploytasktemplate.class.php:331 inc/finalization.class.php:173
+#: inc/notificationtargetrelease.class.php:734
+#: inc/notificationtargetrelease.class.php:861
+#: inc/notificationtargetrelease.class.php:881 inc/risk.class.php:50
+#: inc/testtemplate.class.php:66 templates/timeline.html.twig:91
+msgid "Risk"
+msgid_plural "Risk"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/risktemplate.class.php:56 templates/form_risk.html.twig:116
+msgid "Risk template"
+msgid_plural "Risk templates"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/notificationtargetrelease.class.php:699 inc/risktemplate.class.php:158
+#: inc/typerisk.class.php:48 templates/form_risk.html.twig:143
+msgid "Risk type"
+msgid_plural "Risk types"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/release.class.php:773
+msgid "Risks defined"
+msgstr ""
+
+#: inc/finalization.class.php:182 inc/notificationtargetrelease.class.php:735
+#: inc/notificationtargetrelease.class.php:736
+#: inc/notificationtargetrelease.class.php:862
+#: inc/notificationtargetrelease.class.php:882
+#: inc/releasetemplate.class.php:160 inc/releasetemplate.class.php:705
+#: inc/rollback.class.php:51 templates/timeline.html.twig:93
+msgid "Rollback"
+msgid_plural "Rollbacks"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/rollbacktemplate.class.php:53 templates/form_rollback.html.twig:116
+msgid "Rollback template"
+msgid_plural "Rollback templates"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/release.class.php:774
+msgid "Rollbacks defined"
+msgstr ""
+
+#: templates/footer.html.twig:165 templates/footer.html.twig:167
+#: templates/form_test.html.twig:243 templates/form_deploytask.html.twig:400
+#: templates/form_rollback.html.twig:171 templates/form_risk.html.twig:201
+msgctxt "button"
+msgid "Save"
+msgstr ""
+
+#: inc/change_release.class.php:319 inc/release.class.php:301
+#: inc/releasetemplate.class.php:144 inc/releasetemplate.class.php:653
+#: inc/releasetemplate.class.php:865 templates/fields_panel.html.twig:203
+#: templates/fields_panel.html.twig:216
+msgid "Service shutdown"
+msgstr ""
+
+#: inc/release.class.php:309 inc/releasetemplate.class.php:148
+#: inc/releasetemplate.class.php:660 inc/releasetemplate.class.php:882
+#: templates/fields_panel.html.twig:230
+msgid "Service shutdown details"
+msgstr ""
+
+#: templates/form_deploytask.html.twig:379
+msgid "Set the status to pending"
+msgstr ""
+
+#: templates/form_test.html.twig:212 templates/form_deploytask.html.twig:283
+msgid "Status"
+msgstr ""
+
+#: templates/timeline.html.twig:193
+msgid "Task"
+msgid_plural "Tasks"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/form_deploytask.html.twig:226
+msgid "Task template"
+msgid_plural "Task templates"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/review.class.php:174
+msgid "Technical Support Document"
+msgstr ""
+
+#: inc/finalization.class.php:203 inc/notificationtargetrelease.class.php:860
+#: inc/notificationtargetrelease.class.php:880
+#: inc/releasetemplate.class.php:156 inc/releasetemplate.class.php:681
+#: inc/test.class.php:52 templates/timeline.html.twig:89
+msgid "Test"
+msgid_plural "Tests"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/testtemplate.class.php:52 templates/form_test.html.twig:128
+msgid "Test template"
+msgid_plural "Test templates"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/notificationtargetrelease.class.php:712 inc/testtemplate.class.php:61
+#: inc/testtemplate.class.php:170 inc/typetest.class.php:48
+#: templates/form_test.html.twig:155
+msgid "Test type"
+msgid_plural "Test types"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/release.class.php:776
+msgid "Tests in progress"
+msgstr ""
+
+#: front/finalization.php:70
+msgid "The release has been finalized"
+msgstr ""
+
+#: templates/filter_timeline.html.twig:89
+msgid "Timeline filter"
+msgstr ""
+
+#: templates/form_test.html.twig:146 templates/form_deploytask.html.twig:199
+#: templates/form_rollback.html.twig:134 templates/form_risk.html.twig:134
+msgid "Title"
+msgstr ""
+
+#: templates/form_test.html.twig:215 templates/form_deploytask.html.twig:286
+#: templates/form_rollback.html.twig:49 templates/form_risk.html.twig:49
+#: templates/timeline.html.twig:119
+msgid "To do"
+msgstr ""
+
+#: inc/release.class.php:777
+msgid "To finalized"
+msgstr ""
+
+#: templates/footer.html.twig:113
+msgid "Toggle panels width"
+msgstr ""
+
+#: inc/notificationtargetrelease.class.php:53
+msgid "Update of a release"
+msgstr ""
+
+#: templates/timeline.html.twig:199
+msgid "Validation"
+msgid_plural "Validations"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/filter_timeline.html.twig:122
+msgid "View TODO list"
+msgstr ""
+
+#: templates/footer.html.twig:86
+msgid "View other actions"
+msgstr ""

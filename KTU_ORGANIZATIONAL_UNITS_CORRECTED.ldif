@@ -1,0 +1,12 @@
+# People Organizational Unit
+dn: ou=people,ou=ktu,dc=glpi,dc=local
+objectClass: organizationalUnit
+ou: people
+description: KTU Personeli
+
+# Groups Organizational Unit  
+dn: ou=groups,ou=ktu,dc=glpi,dc=local
+objectClass: organizationalUnit
+ou: groups
+description: KTU Departman Gruplari
+

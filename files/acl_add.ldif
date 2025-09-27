@@ -1,0 +1,11 @@
+dn: olcDatabase={2}mdb,cn=config
+changetype: modify
+add: olcAccess
+olcAccess: {0}to attrs=userPassword,shadowLastChange
+  by self write
+  by anonymous auth
+  by dn="cn=Manager,dc=glpi,dc=local" write
+  by * none
+olcAccess: {1}to *
+  by dn.exact="cn=Manager,dc=glpi,dc=local" write
+  by * read

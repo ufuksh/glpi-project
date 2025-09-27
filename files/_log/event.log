@@ -1,0 +1,368 @@
+2025-07-10 23:37:31 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: glpi, 92.44.171.193 IP adresinden oturum açtı
+2025-07-12 22:12:56 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: glpi, 176.88.97.154 IP adresinden oturum açtı
+2025-07-15 19:41:38 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: glpi, 176.88.100.84 IP adresinden oturum açtı
+2025-07-15 20:07:06 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 4] 3: Davranışlar eklentisi glpi (2) tarafından kuruldu.
+2025-07-15 20:07:07 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 5] 3: Davranışlar eklentisi glpi (2) tarafından kullanıma alındı.
+2025-07-15 20:15:38 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: glpi, 176.88.100.84 IP adresinden oturum açtı
+2025-07-15 20:21:28 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: glpi, 176.88.100.84 IP adresinden oturum açamadı
+2025-07-15 20:21:33 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: glpi, 176.88.100.84 IP adresinden oturum açtı
+2025-07-15 20:42:13 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: glpi, 176.88.100.84 IP adresinden oturum açtı
+2025-07-16 14:22:06 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: glpi, 176.88.102.33 IP adresinden oturum açtı
+2025-07-16 14:29:05 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: glpi, 176.88.102.33 IP adresinden oturum açtı
+2025-07-16 14:33:40 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: glpi, 176.88.102.33 IP adresinden oturum açamadı
+2025-07-16 14:33:44 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: glpi, 176.88.102.33 IP adresinden oturum açtı
+2025-07-16 14:37:09 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: glpi, 176.88.102.33 IP adresinden oturum açamadı
+2025-07-16 14:37:13 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: glpi, 176.88.102.33 IP adresinden oturum açtı
+2025-07-16 14:55:23 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: , 176.88.102.33 IP adresinden oturum açamadı
+2025-07-16 14:55:30 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: , 176.88.102.33 IP adresinden oturum açamadı
+2025-07-16 14:56:01 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: , 176.88.102.33 IP adresinden oturum açamadı
+2025-07-16 15:02:09 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: , 176.88.102.33 IP adresinden oturum açamadı
+2025-07-16 15:02:22 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: , 176.88.102.33 IP adresinden oturum açamadı
+2025-07-16 15:03:07 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: , 176.88.102.33 IP adresinden oturum açamadı
+2025-07-16 15:03:23 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: , 176.88.102.33 IP adresinden oturum açamadı
+2025-07-16 15:07:37 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: , 176.88.102.33 IP adresinden oturum açamadı
+2025-07-16 15:08:58 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: , 176.88.102.33 IP adresinden oturum açamadı
+2025-07-16 15:10:12 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: ktu, 176.88.102.33 IP adresinden oturum açamadı
+2025-07-16 15:10:42 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: KTU, 176.88.102.33 IP adresinden oturum açamadı
+2025-07-16 15:10:56 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: ktu, 176.88.102.33 IP adresinden oturum açamadı
+2025-07-16 15:13:29 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: ktuadmin, 176.88.102.33 IP adresinden oturum açtı
+2025-07-16 15:14:25 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: ktuadmin, 176.88.102.33 IP adresinden oturum açtı
+2025-07-16 15:39:45 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: ktuadmin, 176.88.102.33 IP adresinden oturum açtı
+2025-07-16 16:00:55 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 41] 3: Apps structures eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:01:07 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 42] 3: Diğer uyarı eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:01:19 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 43] 3: ActualTime eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:01:22 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 44] 3: Activities eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:01:24 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 45] 3: Hesaplar eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:01:25 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 46] 3: Aygıt panosu eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:01:25 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 47] 3: Activities eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:01:27 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 48] 3: Diğer uyarı eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:01:28 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 49] 3: Hesaplar eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:01:29 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 50] 3: Aygıt panosu eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:01:40 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 51] 3: Auto exports searches eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:01:46 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 52] 3: Auto exports searches eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:02:35 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 53] 3: Child Tickets Manager eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:02:36 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 54] 3: Child Tickets Manager eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:02:48 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 55] 3: Business Processes eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:02:57 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 56] 3: CMDB eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:03:01 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 57] 3: Costs eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:03:03 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 58] 3: Dataflows eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:03:03 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 59] 3: CMDB eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:03:04 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 60] 3: Costs eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:03:07 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 61] 3: Veri aktarımı eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:03:08 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 62] 3: Veri aktarımı eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:03:10 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 63] 3: Credit vouchers eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:03:11 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 64] 3: Credit vouchers eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:03:14 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 65] 3: Connections eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:03:16 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 66] 3: Database Inventory eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:03:17 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 67] 3: Data structures eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:03:17 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 68] 3: Database Inventory eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:03:18 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 69] 3: Connections eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:03:19 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 70] 3: Data structures eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:03:22 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 71] 3: Consumable request eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:03:23 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 72] 3: Consumable request eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:03:38 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 73] 3: Diagrams eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:03:39 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 74] 3: Diagrams eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:03:45 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 75] 3: Entities portal eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:03:49 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 76] 3: Form Creator eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:03:49 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 77] 3: Entities portal eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:03:50 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 78] 3: Form Creator eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:04:12 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 79] 3: Functional Areas eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:04:12 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 80] 3: Functional Areas eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:04:16 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 81] 3: Üste aktarma eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:04:17 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 82] 3: Üste aktarma eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:04:20 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 83] 3: Ek alanlar eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:04:21 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 84] 3: Ek alanlar eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:04:27 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 85] 3: gantt eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:04:27 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 86] 3: gantt eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:04:31 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 87] 3: Nesne yönetimi eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:04:32 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 88] 3: Nesne yönetimi eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:04:59 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 89] 3: Mali rapor eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:04:59 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 90] 3: Mali rapor eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:05:18 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 91] 3: JS Addons eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:05:18 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 92] 3: IP Addressing eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:05:20 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 93] 3: JS Addons eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:05:21 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 94] 3: IP Addressing eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:05:31 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 95] 3: GLPI Inventory eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:05:46 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 96] 3: GLPI Inventory eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:05:50 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 97] 3: ITIL kategori grupları eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:05:53 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 98] 3: Knowledge AutoNumber eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:05:55 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 99] 3: Knowledge AutoNumber eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:05:55 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 100] 3: ITIL kategori grupları eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:06:08 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 101] 3: İnsan kaynakları eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:06:09 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 102] 3: İnsan kaynakları eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:06:21 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 103] 3: Mail Analyzer eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:06:31 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 104] 3: More ticket eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:06:32 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 105] 3: Mail Analyzer eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:06:34 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 106] 3: More ticket eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:06:40 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 107] 3: My Dashboard eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:06:57 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 108] 3: My Dashboard eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:07:07 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 109] 3: Metabase eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:07:09 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 110] 3: Metabase eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:07:13 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 111] 3: More satisfaction eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:07:14 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 112] 3: More satisfaction eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:07:19 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 113] 3: Uyarılar eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:07:20 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 114] 3: Uyarılar eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:07:26 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 115] 3: Diğer raporlar eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:07:27 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 116] 3: Diğer raporlar eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:07:30 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 117] 3: Sağlayıcıları içe aktarma eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:07:31 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 118] 3: Sağlayıcıları içe aktarma eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:07:35 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 119] 3: Oauth IMAP eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:07:37 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 120] 3: Oauth IMAP eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:07:44 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 121] 3: Sipariş yönetimi eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:07:45 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 122] 3: Sipariş yönetimi eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:07:47 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 123] 3: Purchase request eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:07:50 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 124] 3: Sürümler eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:07:51 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 125] 3: Purchase request eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:07:53 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 126] 3: PDF olarak yazdır eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:07:53 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 127] 3: Sürümler eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:07:55 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 128] 3: PDF olarak yazdır eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:08:00 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 129] 3: phpcas eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:08:01 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 130] 3: phpcas eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:08:06 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 131] 3: OCS Inventory NG eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:08:07 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 132] 3: OCS Inventory NG eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:08:11 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 133] 3: OneTimeSecret eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:08:12 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 134] 3: OneTimeSecret eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:08:15 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 135] 3: Raporlar eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:08:16 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 136] 3: Raporlar eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:08:28 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 137] 3: Round Robin eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:08:29 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 138] 3: Round Robin eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:08:34 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 139] 3: Arayüz - SCCM eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:08:50 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 140] 3: Statecheck Rules eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:08:51 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 141] 3: Statecheck Rules eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:08:54 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 142] 3: Ticketfilter eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:08:55 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 143] 3: Stock gestion eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:08:57 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 144] 3: Tasks list eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:08:57 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 145] 3: Ticketfilter eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:08:58 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 146] 3: Stock gestion eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:08:59 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 147] 3: Tasks list eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:09:02 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 148] 3: TaskDrop eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:09:03 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 149] 3: TaskDrop eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:09:05 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 150] 3: Split Timeline Action Buttons eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:09:06 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 151] 3: Split Timeline Action Buttons eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:09:09 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 152] 3: Etiket yönetimi eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:09:10 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 153] 3: Etiket yönetimi eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:09:18 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 154] 3: Timeline of tickets eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:09:19 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 155] 3: Timeline of tickets eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:09:23 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 156] 3: Ögenin yaşam döngüsü (kaldır) eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:09:24 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 157] 3: Ögenin yaşam döngüsü (kaldır) eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:09:30 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 158] 3: Webhooks eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:09:31 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 159] 3: Webhooks eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:09:37 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 160] 3: Web Resources eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:09:38 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 161] 3: Web Resources eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:09:43 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 162] 3: Wikit eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:09:44 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 163] 3: Wikit eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:09:48 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 164] 3: Used items export eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:09:49 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 165] 3: Used items export eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:09:53 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 166] 3: Tree view eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:09:54 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 167] 3: Tree view eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:09:57 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 168] 3: Sınıflama eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:09:58 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 169] 3: Sınıflama eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:10:00 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 170] 3: VIP eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:10:02 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 171] 3: VIP eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-16 16:10:07 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 172] 3: YAGP eklentisi ktuadmin (2) tarafından kuruldu.
+2025-07-16 16:10:08 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+[setup] [Plugin 173] 3: YAGP eklentisi ktuadmin (2) tarafından kullanıma alındı.
+2025-07-17 15:42:03 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: glpiadmin, 176.232.183.128 IP adresinden oturum açamadı
+2025-07-17 15:42:23 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: glpiadmin, 176.232.183.128 IP adresinden oturum açamadı
+2025-07-17 15:43:29 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: ktuadmin, 176.232.183.128 IP adresinden oturum açtı
+2025-07-17 15:44:22 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: http://3.72.60.254/, 178.240.21.48 IP adresinden oturum açamadı
+2025-07-17 15:44:57 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: ktuadmin, 178.240.21.48 IP adresinden oturum açtı
+2025-07-17 20:06:19 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: ktuadmin, 176.232.183.128 IP adresinden oturum açtı
+2025-07-17 22:25:47 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: ktuadmin, 176.232.183.128 IP adresinden oturum açtı
+2025-07-22 18:44:00 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: ktuadmin, 176.40.226.41 IP adresinden oturum açtı
+2025-07-22 20:19:10 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: ktuadmin, 176.40.226.41 IP adresinden oturum açtı
+2025-07-23 10:17:55 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: ktuadmin, 31.143.41.175 IP adresinden oturum açtı
+2025-07-23 10:58:38 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: ktuadmin, 31.143.41.175 IP adresinden oturum açtı
+2025-07-29 21:52:50 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: ktuadmin, 92.44.169.191 IP adresinden oturum açtı
+2025-08-04 21:52:45 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: ktuadmin, 176.88.93.65 IP adresinden oturum açtı
+2025-08-13 15:24:14 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: ktuadmin, 176.88.97.36 IP adresinden oturum açtı
+2025-08-26 13:09:06 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: ktuadmin, 176.88.100.100 IP adresinden oturum açamadı
+2025-08-26 13:09:18 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: ktuadmin, 176.88.100.100 IP adresinden oturum açtı
+2025-09-15 06:04:52 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: ktuadmin, 176.88.92.52 IP adresinden oturum açtı
+2025-09-15 07:14:56 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: ktuadmin, 176.88.92.52 IP adresinden oturum açamadı
+2025-09-15 07:15:08 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: ktuadmin, 176.88.92.52 IP adresinden oturum açtı
+2025-09-27 20:35:03 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: ktuadmin, 176.232.182.168 IP adresinden oturum açtı
+2025-09-27 22:13:43 [@ip-172-31-26-195.eu-central-1.compute.internal]
+[login] 3: ktuadmin, 176.88.96.132 IP adresinden oturum açtı

@@ -1,0 +1,100 @@
+# 1. Ahmet Ege - IT Department Manager
+dn: uid=ahmet.ege,ou=people,ou=ktu,dc=glpi,dc=local
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: organizationalPerson
+objectClass: person
+uid: ahmet.ege
+cn: Ahmet Ege
+sn: Ege
+givenName: Ahmet
+displayName: Ahmet Ege
+mail: ahmet.ege@ktu.edu.tr
+telephoneNumber: +90 462 377 3000
+mobile: +90 532 123 4567
+title: Bilgi Islem Muduru
+description: IT Department Manager - System Administrator
+departmentNumber: IT
+employeeNumber: 2024001
+employeeType: Permanent
+userPassword: {SSHA}Ahmet123!
+uidNumber: 1001
+gidNumber: 100
+homeDirectory: /home/ahmet.ege
+loginShell: /bin/bash
+
+# 2. Ayse Ozkan - Chief Accountant
+dn: uid=ayse.ozkan,ou=people,ou=ktu,dc=glpi,dc=local
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: organizationalPerson
+objectClass: person
+uid: ayse.ozkan
+cn: Ayse Ozkan
+sn: Ozkan
+givenName: Ayse
+displayName: Ayse Ozkan
+mail: ayse.ozkan@ktu.edu.tr
+telephoneNumber: +90 462 377 4000
+mobile: +90 533 234 5678
+title: Baş Muhasebeci
+description: Chief Accountant - Financial Management
+departmentNumber: Muhasebe
+employeeNumber: 2024004
+employeeType: Permanent
+userPassword: {SSHA}Ayse123!
+uidNumber: 1004
+gidNumber: 200
+homeDirectory: /home/ayse.ozkan
+loginShell: /bin/bash
+
+# 3. Zeynep Sahin - HR Manager
+dn: uid=zeynep.sahin,ou=people,ou=ktu,dc=glpi,dc=local
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: organizationalPerson
+objectClass: person
+uid: zeynep.sahin
+cn: Zeynep Sahin
+sn: Sahin
+givenName: Zeynep
+displayName: Zeynep Sahin
+mail: zeynep.sahin@ktu.edu.tr
+telephoneNumber: +90 462 377 5000
+mobile: +90 536 456 7891
+title: IK Muduru
+description: Human Resources Manager - Personnel Management
+departmentNumber: InsanKaynaklari
+employeeNumber: 2024006
+employeeType: Permanent
+userPassword: {SSHA}Zeynep123!
+uidNumber: 1006
+gidNumber: 300
+homeDirectory: /home/zeynep.sahin
+loginShell: /bin/bash
+
+# 4. Elif Gunes - Marketing Manager
+dn: uid=elif.gunes,ou=people,ou=ktu,dc=glpi,dc=local
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: organizationalPerson
+objectClass: person
+uid: elif.gunes
+cn: Elif Gunes
+sn: Gunes
+givenName: Elif
+displayName: Elif Gunes
+mail: elif.gunes@ktu.edu.tr
+telephoneNumber: +90 462 377 6000
+mobile: +90 538 678 9013
+title: Pazarlama Muduru
+description: Marketing Manager - Digital Marketing & Communications
+departmentNumber: Pazarlama
+employeeNumber: 2024008
+employeeType: Permanent
+userPassword: {SSHA}Elif123!
+uidNumber: 1008
+gidNumber: 400
+homeDirectory: /home/elif.gunes
+loginShell: /bin/bash
+

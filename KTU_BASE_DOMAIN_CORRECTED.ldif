@@ -1,0 +1,6 @@
+# KTU Root Domain Entry - GLPI Local Base DN'e uygun
+dn: ou=ktu,dc=glpi,dc=local
+objectClass: organizationalUnit
+ou: ktu
+description: Karadeniz Teknik Universitesi - KTU
+

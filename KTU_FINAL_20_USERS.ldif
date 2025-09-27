@@ -1,0 +1,405 @@
+# KTU LDAP Final 20 Users - Clean Import
+# Base DN: dc=glpi,dc=local
+# Structure: ou=people,ou=ktu,dc=glpi,dc=local
+# Created: August 2025 - After User Cleanup
+
+# 1. Ahmet Ege - IT Department Manager
+dn: uid=ahmet.ege,ou=people,ou=ktu,dc=glpi,dc=local
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+uid: ahmet.ege
+cn: Ahmet Ege
+sn: Ege
+givenName: Ahmet
+displayName: Ahmet Ege
+mail: ahmet.ege@ktu.edu.tr
+telephoneNumber: +90 462 377 3000
+mobile: +90 532 123 4567
+title: IT Department Manager
+description: Bilgi İşlem Daire Başkanı - System Administrator
+departmentNumber: IT
+employeeNumber: KTU2024001
+employeeType: Permanent
+userPassword: {SSHA}Ahmet123!
+
+# 2. Mehmet Kaya - Network Engineer  
+dn: uid=mehmet.kaya,ou=people,ou=ktu,dc=glpi,dc=local
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+uid: mehmet.kaya
+cn: Mehmet Kaya
+sn: Kaya
+givenName: Mehmet
+displayName: Mehmet Kaya
+mail: mehmet.kaya@ktu.edu.tr
+telephoneNumber: +90 462 377 3001
+mobile: +90 535 789 1234
+title: Network Engineer
+description: Senior Network Infrastructure Specialist
+departmentNumber: IT
+employeeNumber: KTU2024002
+employeeType: Permanent
+userPassword: {SSHA}Mehmet123!
+
+# 3. Fatma Demir - Database Administrator
+dn: uid=fatma.demir,ou=people,ou=ktu,dc=glpi,dc=local
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+uid: fatma.demir
+cn: Fatma Demir
+sn: Demir
+givenName: Fatma
+displayName: Fatma Demir
+mail: fatma.demir@ktu.edu.tr
+telephoneNumber: +90 462 377 3002
+mobile: +90 538 456 7890
+title: Database Administrator
+description: Senior Database Administrator - Oracle & MySQL Specialist
+departmentNumber: IT
+employeeNumber: KTU2024003
+employeeType: Permanent
+userPassword: {SSHA}Fatma123!
+
+# 4. Emre Ozturk - System Engineer
+dn: uid=emre.ozturk,ou=people,ou=ktu,dc=glpi,dc=local
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+uid: emre.ozturk
+cn: Emre Ozturk
+sn: Ozturk
+givenName: Emre
+displayName: Emre Ozturk
+mail: emre.ozturk@ktu.edu.tr
+telephoneNumber: +90 462 377 3003
+mobile: +90 540 890 1235
+title: System Engineer
+description: Linux/Windows Server Administration Specialist
+departmentNumber: IT
+employeeNumber: KTU2024004
+employeeType: Permanent
+userPassword: {SSHA}Emre123!
+
+# 5. Seda Koc - IT Support Specialist
+dn: uid=seda.koc,ou=people,ou=ktu,dc=glpi,dc=local
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+uid: seda.koc
+cn: Seda Koc
+sn: Koc
+givenName: Seda
+displayName: Seda Koc
+mail: seda.koc@ktu.edu.tr
+telephoneNumber: +90 462 377 3004
+mobile: +90 541 901 2346
+title: IT Support Specialist
+description: Help Desk & User Support Specialist
+departmentNumber: IT
+employeeNumber: KTU2024005
+employeeType: Permanent
+userPassword: {SSHA}Seda123!
+
+# 6. Ayse Ozkan - Chief Accountant
+dn: uid=ayse.ozkan,ou=people,ou=ktu,dc=glpi,dc=local
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+uid: ayse.ozkan
+cn: Ayse Ozkan
+sn: Ozkan
+givenName: Ayse
+displayName: Ayse Ozkan
+mail: ayse.ozkan@ktu.edu.tr
+telephoneNumber: +90 462 377 4000
+mobile: +90 533 234 5678
+title: Chief Accountant
+description: Baş Muhasebeci - Financial Management
+departmentNumber: Muhasebe
+employeeNumber: KTU2024006
+employeeType: Permanent
+userPassword: {SSHA}Ayse123!
+
+# 7. Ibrahim Celik - Financial Analyst
+dn: uid=ibrahim.celik,ou=people,ou=ktu,dc=glpi,dc=local
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+uid: ibrahim.celik
+cn: Ibrahim Celik
+sn: Celik
+givenName: Ibrahim
+displayName: Ibrahim Celik
+mail: ibrahim.celik@ktu.edu.tr
+telephoneNumber: +90 462 377 4001
+mobile: +90 534 345 6789
+title: Financial Analyst
+description: Mali Analist - Budget Planning & Analysis
+departmentNumber: Muhasebe
+employeeNumber: KTU2024007
+employeeType: Permanent
+userPassword: {SSHA}Ibrahim123!
+
+# 8. Betul Yildirim - Accounting Specialist
+dn: uid=betul.yildirim,ou=people,ou=ktu,dc=glpi,dc=local
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+uid: betul.yildirim
+cn: Betul Yildirim
+sn: Yildirim
+givenName: Betul
+displayName: Betul Yildirim
+mail: betul.yildirim@ktu.edu.tr
+telephoneNumber: +90 462 377 4002
+mobile: +90 543 123 4568
+title: Accounting Specialist
+description: Muhasebe Uzmanı - General Ledger & Financial Reporting
+departmentNumber: Muhasebe
+employeeNumber: KTU2024008
+employeeType: Permanent
+userPassword: {SSHA}Betul123!
+
+# 9. Kerem Dogan - Budget Analyst
+dn: uid=kerem.dogan,ou=people,ou=ktu,dc=glpi,dc=local
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+uid: kerem.dogan
+cn: Kerem Dogan
+sn: Dogan
+givenName: Kerem
+displayName: Kerem Dogan
+mail: kerem.dogan@ktu.edu.tr
+telephoneNumber: +90 462 377 4003
+mobile: +90 544 234 5679
+title: Budget Analyst
+description: Bütçe Analisti - Financial Planning & Control
+departmentNumber: Muhasebe
+employeeNumber: KTU2024009
+employeeType: Permanent
+userPassword: {SSHA}Kerem123!
+
+# 10. Zeynep Sahin - HR Manager
+dn: uid=zeynep.sahin,ou=people,ou=ktu,dc=glpi,dc=local
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+uid: zeynep.sahin
+cn: Zeynep Sahin
+sn: Sahin
+givenName: Zeynep
+displayName: Zeynep Sahin
+mail: zeynep.sahin@ktu.edu.tr
+telephoneNumber: +90 462 377 5000
+mobile: +90 536 456 7891
+title: HR Manager
+description: İnsan Kaynakları Müdürü - Personnel Management
+departmentNumber: InsanKaynaklari
+employeeNumber: KTU2024010
+employeeType: Permanent
+userPassword: {SSHA}Zeynep123!
+
+# 11. Hasan Yilmaz - HR Specialist
+dn: uid=hasan.yilmaz,ou=people,ou=ktu,dc=glpi,dc=local
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+uid: hasan.yilmaz
+cn: Hasan Yilmaz
+sn: Yilmaz
+givenName: Hasan
+displayName: Hasan Yilmaz
+mail: hasan.yilmaz@ktu.edu.tr
+telephoneNumber: +90 462 377 5001
+mobile: +90 537 567 8902
+title: HR Specialist
+description: İK Uzmanı - Recruitment & Employee Relations
+departmentNumber: InsanKaynaklari
+employeeNumber: KTU2024011
+employeeType: Permanent
+userPassword: {SSHA}Hasan123!
+
+# 12. Tugba Erdogan - Training Coordinator
+dn: uid=tugba.erdogan,ou=people,ou=ktu,dc=glpi,dc=local
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+uid: tugba.erdogan
+cn: Tugba Erdogan
+sn: Erdogan
+givenName: Tugba
+displayName: Tugba Erdogan
+mail: tugba.erdogan@ktu.edu.tr
+telephoneNumber: +90 462 377 5002
+mobile: +90 545 345 6780
+title: Training Coordinator
+description: Eğitim Koordinatörü - Employee Development & Training
+departmentNumber: InsanKaynaklari
+employeeNumber: KTU2024012
+employeeType: Permanent
+userPassword: {SSHA}Tugba123!
+
+# 13. Burak Aydin - Recruitment Specialist
+dn: uid=burak.aydin,ou=people,ou=ktu,dc=glpi,dc=local
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+uid: burak.aydin
+cn: Burak Aydin
+sn: Aydin
+givenName: Burak
+displayName: Burak Aydin
+mail: burak.aydin@ktu.edu.tr
+telephoneNumber: +90 462 377 5003
+mobile: +90 546 456 7891
+title: Recruitment Specialist
+description: İşe Alım Uzmanı - Talent Acquisition & Selection
+departmentNumber: InsanKaynaklari
+employeeNumber: KTU2024013
+employeeType: Permanent
+userPassword: {SSHA}Burak123!
+
+# 14. Elif Gunes - Marketing Manager
+dn: uid=elif.gunes,ou=people,ou=ktu,dc=glpi,dc=local
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+uid: elif.gunes
+cn: Elif Gunes
+sn: Gunes
+givenName: Elif
+displayName: Elif Gunes
+mail: elif.gunes@ktu.edu.tr
+telephoneNumber: +90 462 377 6000
+mobile: +90 538 678 9013
+title: Marketing Manager
+description: Pazarlama Müdürü - Digital Marketing & Communications
+departmentNumber: Pazarlama
+employeeNumber: KTU2024014
+employeeType: Permanent
+userPassword: {SSHA}Elif123!
+
+# 15. Mustafa Arslan - Public Relations Specialist
+dn: uid=mustafa.arslan,ou=people,ou=ktu,dc=glpi,dc=local
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+uid: mustafa.arslan
+cn: Mustafa Arslan
+sn: Arslan
+givenName: Mustafa
+displayName: Mustafa Arslan
+mail: mustafa.arslan@ktu.edu.tr
+telephoneNumber: +90 462 377 6001
+mobile: +90 539 789 0124
+title: Public Relations Specialist
+description: Halkla İlişkiler Uzmanı - Media & Communications
+departmentNumber: Pazarlama
+employeeNumber: KTU2024015
+employeeType: Permanent
+userPassword: {SSHA}Mustafa123!
+
+# 16. Merve Kara - Digital Marketing Specialist
+dn: uid=merve.kara,ou=people,ou=ktu,dc=glpi,dc=local
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+uid: merve.kara
+cn: Merve Kara
+sn: Kara
+givenName: Merve
+displayName: Merve Kara
+mail: merve.kara@ktu.edu.tr
+telephoneNumber: +90 462 377 6002
+mobile: +90 547 567 8902
+title: Digital Marketing Specialist
+description: Dijital Pazarlama Uzmanı - Social Media & Online Marketing
+departmentNumber: Pazarlama
+employeeNumber: KTU2024016
+employeeType: Permanent
+userPassword: {SSHA}Merve123!
+
+# 17. Can Turan - Content Creator
+dn: uid=can.turan,ou=people,ou=ktu,dc=glpi,dc=local
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+uid: can.turan
+cn: Can Turan
+sn: Turan
+givenName: Can
+displayName: Can Turan
+mail: can.turan@ktu.edu.tr
+telephoneNumber: +90 462 377 6003
+mobile: +90 548 678 9013
+title: Content Creator
+description: İçerik Üretim Uzmanı - Multimedia Content & Design
+departmentNumber: Pazarlama
+employeeNumber: KTU2024017
+employeeType: Permanent
+userPassword: {SSHA}Can123!
+
+# 18. Gizem Akbas - Web Developer
+dn: uid=gizem.akbas,ou=people,ou=ktu,dc=glpi,dc=local
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+uid: gizem.akbas
+cn: Gizem Akbas
+sn: Akbas
+givenName: Gizem
+displayName: Gizem Akbas
+mail: gizem.akbas@ktu.edu.tr
+telephoneNumber: +90 462 377 3006
+mobile: +90 549 789 0124
+title: Web Developer
+description: Frontend Developer - Web Applications & User Interface
+departmentNumber: IT
+employeeNumber: KTU2024018
+employeeType: Permanent
+userPassword: {SSHA}Gizem123!
+
+# 19. Omer Celik - DevOps Engineer
+dn: uid=omer.celik,ou=people,ou=ktu,dc=glpi,dc=local
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+uid: omer.celik
+cn: Omer Celik
+sn: Celik
+givenName: Omer
+displayName: Omer Celik
+mail: omer.celik@ktu.edu.tr
+telephoneNumber: +90 462 377 3007
+mobile: +90 550 890 1235
+title: DevOps Engineer
+description: DevOps Engineer - CI/CD Pipeline & Cloud Infrastructure
+departmentNumber: IT
+employeeNumber: KTU2024019
+employeeType: Permanent
+userPassword: {SSHA}Omer123!
+
+# 20. Ogun Polat - Security Specialist
+dn: uid=ogun.polat,ou=people,ou=ktu,dc=glpi,dc=local
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+uid: ogun.polat
+cn: Ogun Polat
+sn: Polat
+givenName: Ogun
+displayName: Ogun Polat
+mail: ogun.polat@ktu.edu.tr
+telephoneNumber: +90 462 377 3005
+mobile: +90 542 012 3457
+title: Security Specialist
+description: Information Security Specialist - Cyber Security & Risk Management
+departmentNumber: IT
+employeeNumber: KTU2024020
+employeeType: Permanent
+userPassword: {SSHA}Ogun123!
+

@@ -1,0 +1,48 @@
+2025-07-15 19:20:40 [@ip-172-31-26-195.eu-central-1.compute.internal]
+CSRF check failed for User ID:  at /
+2025-07-16 15:40:54 [@ip-172-31-26-195.eu-central-1.compute.internal]
+CSRF check failed for User ID:  at /cgi-bin/admin.cgi
+2025-07-17 16:15:34 [@ip-172-31-26-195.eu-central-1.compute.internal]
+CSRF check failed for User ID:  at /boaform/admin/formLogin
+2025-07-18 04:20:12 [@ip-172-31-26-195.eu-central-1.compute.internal]
+CSRF check failed for User ID:  at /
+2025-07-18 05:48:52 [@ip-172-31-26-195.eu-central-1.compute.internal]
+CSRF check failed for User ID:  at /
+2025-07-18 07:37:43 [@ip-172-31-26-195.eu-central-1.compute.internal]
+CSRF check failed for User ID:  at /
+2025-07-18 09:35:38 [@ip-172-31-26-195.eu-central-1.compute.internal]
+CSRF check failed for User ID:  at /hello.world?%ADd+allow_url_include%3d1+%ADd+auto_prepend_file%3dphp://input
+2025-07-18 11:23:27 [@ip-172-31-26-195.eu-central-1.compute.internal]
+CSRF check failed for User ID:  at /
+2025-07-18 12:25:52 [@ip-172-31-26-195.eu-central-1.compute.internal]
+CSRF check failed for User ID:  at /
+2025-07-18 15:54:27 [@ip-172-31-26-195.eu-central-1.compute.internal]
+CSRF check failed for User ID:  at /
+2025-07-18 16:48:43 [@ip-172-31-26-195.eu-central-1.compute.internal]
+CSRF check failed for User ID:  at /cgi-bin/admin.cgi
+2025-07-18 18:40:09 [@ip-172-31-26-195.eu-central-1.compute.internal]
+CSRF check failed for User ID:  at /
+2025-07-18 19:39:49 [@ip-172-31-26-195.eu-central-1.compute.internal]
+CSRF check failed for User ID:  at /
+2025-07-22 22:18:05 [@ip-172-31-26-195.eu-central-1.compute.internal]
+CSRF check failed for User ID:  at /boaform/admin/formLogin
+2025-07-22 22:19:51 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+CSRF check failed for User ID: 2 at /marketplace/metabase/front/config.form.php
+2025-07-22 22:21:08 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+CSRF check failed for User ID: 2 at /marketplace/metabase/front/config.form.php
+2025-07-22 22:21:08 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+CSRF check failed for User ID: 2 at /marketplace/metabase/front/config.form.php
+2025-07-22 22:21:08 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+CSRF check failed for User ID: 2 at /marketplace/metabase/front/config.form.php
+2025-07-22 22:21:16 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+CSRF check failed for User ID: 2 at /marketplace/metabase/front/config.form.php
+2025-07-30 20:59:41 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+CSRF check failed for User ID: 2 at /front/ldap.import.php
+2025-08-04 21:40:27 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+CSRF check failed for User ID: 2 at /front/ticket.form.php?id=10
+2025-08-04 21:45:29 [2@ip-172-31-26-195.eu-central-1.compute.internal]
+CSRF check failed for User ID: 2 at /front/ticket.form.php?id=2
+2025-08-05 16:51:24 [@ip-172-31-26-195.eu-central-1.compute.internal]
+CSRF check failed for User ID:  at /hello.world?%ADd+allow_url_include%3d1+%ADd+auto_prepend_file%3dphp://input
+2025-08-05 19:02:50 [@ip-172-31-26-195.eu-central-1.compute.internal]
+CSRF check failed for User ID:  at /hello.world?%ADd+allow_url_include%3d1+%ADd+auto_prepend_file%3dphp://input
